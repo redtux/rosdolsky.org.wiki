@@ -5,3 +5,5 @@ dedicated to:
 * **Emmy Rosdolsky (1911-2001)**
 * **Roman Rosdolsky (1898-1967)**
 ***
+
+* Test site: https://redtux.github.io/rosdolsky.org
